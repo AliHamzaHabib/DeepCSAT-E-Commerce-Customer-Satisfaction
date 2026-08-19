@@ -27,3 +27,4 @@ This project implements a robust, end-to-end **Deep Learning Artificial Neural N
 - `DeepCSAT_E_Commerce_Customer_Satisfaction_Score_Prediction.ipynb`: The complete end-to-end Jupyter notebook.
 - `eCommerce_Customer_support_data.csv`: The underlying customer support dataset.
 - `best_deep_csat_model.h5`: The saved weights and architecture of the optimized production ANN model.
+- `DOCUMENTATION.md`: Comprehensive technical documentation detailing the data evaluation process, model architecture, metrics, and business impact.
